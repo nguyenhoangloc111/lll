@@ -1,0 +1,300 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+/* --- MAIN BACKGROUND --- */
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 0.95rem;
+  background: #fff !important; /* Đổi sang nền trắng */
+  color: #222;
+  min-height: 100vh;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 24px rgba(102, 126, 234, 0.13);
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    top: 5rem;
+  }
+}
+
+.sidebar-sticky {
+  position: relative;
+  top: 0;
+  height: calc(100vh - 48px);
+  padding-top: 0.5rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.sidebar .nav-link {
+  color: #fff !important;
+  background: transparent !important;
+  border-left: 4px solid transparent;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+  border-left: 4px solid #fff;
+}
+
+.sidebar .nav-link i {
+  color: #fff !important;
+}
+
+.sidebar-heading {
+  color: #b2b7ff !important;
+}
+
+/* --- CARD --- */
+.card {
+  background: #fff !important;
+  border: none;
+  border-radius: 1.25rem;
+  box-shadow: 0 8px 32px rgba(102, 126, 234, 0.18);
+}
+
+.card:hover {
+  box-shadow: 0 16px 48px rgba(148, 116, 194, 0.18);
+  transform: translateY(-4px) scale(1.02);
+}
+
+.card-header {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+  border-radius: 1.25rem 1.25rem 0 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.08);
+}
+
+/* --- STATS CARD (TOTAL) --- */
+.card.border-left-primary,
+.card.border-left-success,
+.card.border-left-info,
+.card.border-left-warning {
+  border-left: 0.5rem solid #667eea !important;
+  background: linear-gradient(120deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 24px rgba(102, 126, 234, 0.13);
+}
+
+/* --- BUTTONS --- */
+.btn,
+.btn-primary,
+.btn-success,
+.btn-info,
+.btn-warning,
+.btn-danger {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.08);
+}
+.btn:hover,
+.btn:focus {
+  background: linear-gradient(90deg, #5a67d8 0%, #6b47dc 100%) !important;
+  color: #fff !important;
+}
+
+/* --- TABLE --- */
+.table,
+.table th,
+.table td {
+  background: #fff !important;
+  color: #222 !important;
+  border-color: #b2b7ff !important;
+}
+.table thead {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+}
+.table th {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+/* --- BADGE --- */
+.badge,
+.bg-success,
+.bg-info,
+.bg-warning,
+.bg-danger,
+.bg-secondary {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+}
+
+/* --- ALERT --- */
+.alert {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  color: #fff !important;
+  border: none !important;
+  box-shadow: 0 2px 12px rgba(102, 126, 234, 0.13);
+}
+
+/* --- FORM --- */
+.form-control {
+  background: #fff !important;
+  color: #222 !important;
+  border: 1px solid #b2b7ff !important;
+}
+.form-control:focus {
+  border-color: #667eea !important;
+  box-shadow: none !important;
+}
+
+/* --- PROGRESS BAR --- */
+.progress {
+  background: #b2b7ff !important;
+}
+.progress-bar {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* --- TIMELINE --- */
+.timeline-item:not(:last-child)::before {
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%) !important;
+}
+.timeline-marker {
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* --- TITLE GRADIENT TEXT --- */
+h1,
+h2,
+h4,
+h6,
+.dashboard-title,
+.gradient-text {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  text-fill-color: transparent !important;
+  color: unset !important;
+}
+
+/* Tiêu đề dùng màu đen, không hiệu ứng gradient */
+h1,
+h2,
+h4,
+h6,
+.dashboard-title,
+.gradient-text {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: initial !important;
+  background-clip: initial !important;
+  text-fill-color: initial !important;
+  color: #222 !important;
+}
+
+/* --- LINK --- */
+a {
+  color: #667eea !important;
+}
+a:hover {
+  color: #764ba2 !important;
+  text-decoration: underline;
+}
+
+/* --- SCROLLBAR --- */
+::-webkit-scrollbar {
+  width: 8px;
+  background: #b2b7ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 4px;
+}
+
+/* --- NAVBAR --- */
+.navbar,
+.navbar.navbar-expand,
+.navbar.navbar-light,
+.navbar.navbar-dark {
+  background: #fff !important;
+  color: #222 !important;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.06);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-text {
+  color: #222 !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:focus,
+.navbar .nav-link:hover {
+  color: #667eea !important;
+  background: #f3f4fa !important;
+  border-radius: 0.25rem;
+}
+
+/* --- OVERRIDE OLD COLOR OVERRIDES --- */
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+a,
+strong,
+b,
+label,
+th,
+td,
+div,
+button {
+  color: #222 !important;
+  background: none;
+}
+
+/* Đổi màu text các tiêu đề thống kê thành màu đen */
+.stats-title,
+.card .text-primary,
+.card .text-success,
+.card .text-info,
+.card .text-warning,
+.card .text-uppercase {
+  color: #222 !important;
+}
+
+/* Nếu dùng thẻ div hoặc span cho các tiêu đề này, thêm selector sau để chắc chắn */
+.card .text-uppercase,
+.card .fw-bold.text-uppercase {
+  color: #222 !important;
+}
+
+/* Đảm bảo text User Management, Course Management luôn màu đen */
+.card .dashboard-title,
+.card .section-title,
+.card .management-title,
+.card h6,
+.card h5,
+.card h4 {
+  color: #222 !important;
+}
+
+/* Nếu dùng thẻ h6 cho các box quản lý */
+h6,
+.card h6 {
+  color: #222 !important;
+}
